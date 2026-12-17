@@ -35,9 +35,9 @@
 
 | 平台与架构 | 发行文件 | 体积 | 校验与启动方式 |
 | :--- | :--- | :--- | :--- |
-| **Windows x64**（单文件版） | [`SCP.Journal.V2.exe`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.exe) | ~809 MB | 双击直接运行，无需安装与配置 |
-| **macOS · Apple Silicon**（M1–M4） | [`SCP.Journal.V2.1.2-mac-arm64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-arm64.zip) | ~483 MB | 完整解压后首次执行 `sh Prepare.command` |
-| **macOS · Intel**（x86_64） | [`SCP.Journal.V2.1.2-mac-x64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-x64.zip) | ~490 MB | 完整解压后首次执行 `sh Prepare.command` |
+| **Windows x64**（单文件版） | [`SCP.Journal.V2.exe`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.exe) | ~810 MB | 双击直接运行，无需安装与配置 |
+| **macOS · Apple Silicon**（M1–M4） | [`SCP.Journal.V2.1.2-mac-arm64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-arm64.zip) | ~484 MB | 完整解压后首次执行 `sh Prepare.command` |
+| **macOS · Intel**（x86_64） | [`SCP.Journal.V2.1.2-mac-x64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-x64.zip) | ~491 MB | 完整解压后首次执行 `sh Prepare.command` |
 
 > **macOS 首次启动指引（未公证说明）**
 > 1. 将下载的 `.zip` **完整解压**到一个文件夹中（不要在压缩包预览中直接打开）。
@@ -55,9 +55,9 @@
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `SCP.Journal.V2.exe` | `454d4ad1307d1fc32309c3508b8fae305e23248dbaa4148b49dac714fec3bb6e` |
-| `SCP.Journal.V2.1.2-mac-arm64.zip` | `5daf90c98953870ec36ae64f52304799da0470066f4739862a9d43b1a0cfd520` |
-| `SCP.Journal.V2.1.2-mac-x64.zip` | `ef94fef40736d2d298a37c0e57aa037cbb2bbd0de53cbb2bf0c127be1ee4d19c` |
+| `SCP.Journal.V2.exe` | `5b18afaacfafafd1118c4232cb30de3caa64ff51001482bc17965f651b7d8a1a` |
+| `SCP.Journal.V2.1.2-mac-arm64.zip` | `546f347087cd24617e4180b69daf533a847aa2e755b00f33226ee17bf829cc8b` |
+| `SCP.Journal.V2.1.2-mac-x64.zip` | `154ceedd66bfbf6902ea43f7cc22197dae3a0900bcd14dea553913c81a59e79c` |
 
 - **Windows (PowerShell)**：`Get-FileHash .\SCP.Journal.V2.exe -Algorithm SHA256`
 - **macOS (Terminal)**：`shasum -a 256 SCP.Journal.V2.1.2-mac-*.zip`
