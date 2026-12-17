@@ -9,10 +9,10 @@
 <p align="center">
   <strong>基金会档案室　/　夜班交接簿 · V2.1.2</strong><br>
   免登录离线阅读终端 · 收录 9,954 篇异常档案 · 专属插画 · 关系图谱 · 原声配乐<br><br>
-  <a href="https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.exe"><strong>下载 Windows x64 单文件版 ↓</strong></a>
-  &nbsp; · &nbsp; <a href="https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-arm64.zip"><strong>下载 macOS (Apple Silicon) ↓</strong></a>
-  &nbsp; · &nbsp; <a href="https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-x64.zip">下载 macOS (Intel) ↓</a>
-  &nbsp; · &nbsp; <a href="https://github.com/bofan7/scp-journal-downloads/releases/tag/v2.1.2">Release v2.1.2</a>
+  <a href="https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2-oil279/SCP.Journal.V2.exe"><strong>下载 Windows x64 单文件版 ↓</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2-oil279/SCP.Journal.V2.1.2-mac-arm64.zip"><strong>下载 macOS (Apple Silicon) ↓</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2-oil279/SCP.Journal.V2.1.2-mac-x64.zip">下载 macOS (Intel) ↓</a>
+  &nbsp; · &nbsp; <a href="https://github.com/bofan7/scp-journal-downloads/releases/tag/v2.1.2-oil279">Release v2.1.2-oil279</a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ### V2.1.2　／　异常档案终端
 
-> *`[CLEARANCE: LEVEL-02]`　终端已就绪。全部 9,954 份异常卷宗已完成本地归档——包含 7,527 篇中文档案、2,414 篇英文档案、3 篇图像档案与 10 个在线入口。前 1,000 篇编号已配备 640 张专属插画（全库共 1,628 张专属插画和 1 张档案照片，其余卷宗配图精选自大都会艺术博物馆 Open Access 馆藏）。*
+> *`[CLEARANCE: LEVEL-02]`　终端已就绪。全部 9,954 份异常卷宗已完成本地归档——包含 7,527 篇中文档案、2,414 篇英文档案、3 篇图像档案与 10 个在线入口。前 1,000 篇编号已配备 658 张专属插画（全库共 1,646 张专属插画和 1 张档案照片，其余卷宗配图精选自大都会艺术博物馆 Open Access 馆藏）。*
 
 ![SCP Journal V2 卷宗阅读界面，左页为 SCP-035 吞噬面具插画，右页为收容措施与值班手记](assets/v2-reader.png)
 
@@ -35,9 +35,9 @@
 
 | 平台与架构 | 发行文件 | 体积 | 校验与启动方式 |
 | :--- | :--- | :--- | :--- |
-| **Windows x64**（单文件版） | [`SCP.Journal.V2.exe`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.exe) | ~809 MB | 双击直接运行，无需安装与配置 |
-| **macOS · Apple Silicon**（M1–M4） | [`SCP.Journal.V2.1.2-mac-arm64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-arm64.zip) | ~546 MB | 完整解压后首次执行 `sh Prepare.command` |
-| **macOS · Intel**（x86_64） | [`SCP.Journal.V2.1.2-mac-x64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-x64.zip) | ~554 MB | 完整解压后首次执行 `sh Prepare.command` |
+| **Windows x64**（单文件版） | [`SCP.Journal.V2.exe`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2-oil279/SCP.Journal.V2.exe) | ~860 MB | 双击直接运行，无需安装与配置 |
+| **macOS · Apple Silicon**（M1–M4） | [`SCP.Journal.V2.1.2-mac-arm64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2-oil279/SCP.Journal.V2.1.2-mac-arm64.zip) | ~600 MB | 完整解压后首次执行 `sh Prepare.command` |
+| **macOS · Intel**（x86_64） | [`SCP.Journal.V2.1.2-mac-x64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2-oil279/SCP.Journal.V2.1.2-mac-x64.zip) | ~608 MB | 完整解压后首次执行 `sh Prepare.command` |
 
 > **macOS 首次启动指引（未公证说明）**
 > 1. 将下载的 `.zip` **完整解压**到一个文件夹中（不要在压缩包预览中直接打开）。
@@ -55,9 +55,9 @@
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `SCP.Journal.V2.exe` | `bd9a82a360eb3858fa721ff2a4b42f5f56a2a2031beb27cabf532ec883ed0e73` |
-| `SCP.Journal.V2.1.2-mac-arm64.zip` | `461afaed7179be43efd418e87da47b4a4bc5516d0c135c784d72e85346a51f30` |
-| `SCP.Journal.V2.1.2-mac-x64.zip` | `1616851e3dc8ff11354416052745b7bd610fcd7804feac79991df2d706b0b80e` |
+| `SCP.Journal.V2.exe` | `31d4d2745cfa5a121322017dc6bd5dd28bb0850e619d052035e332be8215db05` |
+| `SCP.Journal.V2.1.2-mac-arm64.zip` | `ff7c260eab0552802f1bd2ff5df60ab4007a62f37540ced186fcd486f40a6e3e` |
+| `SCP.Journal.V2.1.2-mac-x64.zip` | `23b49e52ae962142a53fca894e4c2fa724b2e438839271efcf8c3b329f055b6e` |
 
 - **Windows (PowerShell)**：`Get-FileHash .\SCP.Journal.V2.exe -Algorithm SHA256`
 - **macOS (Terminal)**：`shasum -a 256 SCP.Journal.V2.1.2-mac-*.zip`
