@@ -21,7 +21,7 @@
 
 ### V2.1.2　／　异常档案终端
 
-> *`[CLEARANCE: LEVEL-02]`　终端已就绪。全部 9,954 份异常卷宗已完成本地归档——包含 7,527 篇中文档案、2,414 篇英文档案、3 篇图像档案与 10 个在线入口。前 1,000 篇编号已配备 641 张专属插画（全库共 1,629 篇专属插画编号，其余卷宗配图精选自大都会艺术博物馆 Open Access 馆藏）。*
+> *`[CLEARANCE: LEVEL-02]`　终端已就绪。全部 9,954 份异常卷宗已完成本地归档——包含 7,527 篇中文档案、2,414 篇英文档案、3 篇图像档案与 10 个在线入口。前 1,000 篇编号已配备 640 张专属插画（全库共 1,628 张专属插画和 1 张档案照片，其余卷宗配图精选自大都会艺术博物馆 Open Access 馆藏）。*
 
 ![SCP Journal V2 卷宗阅读界面，左页为 SCP-035 吞噬面具插画，右页为收容措施与值班手记](assets/v2-reader.png)
 
@@ -35,9 +35,9 @@
 
 | 平台与架构 | 发行文件 | 体积 | 校验与启动方式 |
 | :--- | :--- | :--- | :--- |
-| **Windows x64**（单文件版） | [`SCP.Journal.V2.exe`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.exe) | ~810 MB | 双击直接运行，无需安装与配置 |
-| **macOS · Apple Silicon**（M1–M4） | [`SCP.Journal.V2.1.2-mac-arm64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-arm64.zip) | ~484 MB | 完整解压后首次执行 `sh Prepare.command` |
-| **macOS · Intel**（x86_64） | [`SCP.Journal.V2.1.2-mac-x64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-x64.zip) | ~491 MB | 完整解压后首次执行 `sh Prepare.command` |
+| **Windows x64**（单文件版） | [`SCP.Journal.V2.exe`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.exe) | ~809 MB | 双击直接运行，无需安装与配置 |
+| **macOS · Apple Silicon**（M1–M4） | [`SCP.Journal.V2.1.2-mac-arm64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-arm64.zip) | ~546 MB | 完整解压后首次执行 `sh Prepare.command` |
+| **macOS · Intel**（x86_64） | [`SCP.Journal.V2.1.2-mac-x64.zip`](https://github.com/bofan7/scp-journal-downloads/releases/download/v2.1.2/SCP.Journal.V2.1.2-mac-x64.zip) | ~554 MB | 完整解压后首次执行 `sh Prepare.command` |
 
 > **macOS 首次启动指引（未公证说明）**
 > 1. 将下载的 `.zip` **完整解压**到一个文件夹中（不要在压缩包预览中直接打开）。
@@ -55,9 +55,9 @@
 
 | 文件名 | SHA-256 |
 | :--- | :--- |
-| `SCP.Journal.V2.exe` | `5b18afaacfafafd1118c4232cb30de3caa64ff51001482bc17965f651b7d8a1a` |
-| `SCP.Journal.V2.1.2-mac-arm64.zip` | `546f347087cd24617e4180b69daf533a847aa2e755b00f33226ee17bf829cc8b` |
-| `SCP.Journal.V2.1.2-mac-x64.zip` | `154ceedd66bfbf6902ea43f7cc22197dae3a0900bcd14dea553913c81a59e79c` |
+| `SCP.Journal.V2.exe` | `bd9a82a360eb3858fa721ff2a4b42f5f56a2a2031beb27cabf532ec883ed0e73` |
+| `SCP.Journal.V2.1.2-mac-arm64.zip` | `461afaed7179be43efd418e87da47b4a4bc5516d0c135c784d72e85346a51f30` |
+| `SCP.Journal.V2.1.2-mac-x64.zip` | `1616851e3dc8ff11354416052745b7bd610fcd7804feac79991df2d706b0b80e` |
 
 - **Windows (PowerShell)**：`Get-FileHash .\SCP.Journal.V2.exe -Algorithm SHA256`
 - **macOS (Terminal)**：`shasum -a 256 SCP.Journal.V2.1.2-mac-*.zip`
